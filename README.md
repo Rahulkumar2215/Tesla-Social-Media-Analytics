@@ -68,9 +68,3 @@ The solution transforms raw data into **actionable business insights**, enabling
 
 This project demonstrates how Excel can be used as a powerful analytics tool to convert raw social media data into meaningful insights that support strategic decision-making.
 
-
-## ⭐ If you like this project
-
-Give it a star ⭐ and feel free to connect!
-
----
